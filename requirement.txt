@@ -1,0 +1,5 @@
+# install these three library
+
+streamlit
+nltk
+scikit-learn
